@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olive Bake's</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-section {
+            background-image: url('https://images.unsplash.com/photo-1606313564200-e75d5e30476c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+            background-color: rgba(69, 1, 2, 0.7);
+        }
+        
+        .brownie-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .flavor-tab.active {
+            background-color: #F9A700;
+            color: #450102;
+        }
+        
+        .flavor-tab:not(.active):hover {
+            background-color: #FDE4BB;
+        }
+        
+        .testimonial-card {
+            background-color: #FDE4BB;
+        }
+        
+        .newsletter-input:focus {
+            outline: 2px solid #F9A700;
+        }
+        
+        /* Animation for the hero button */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#FDE4BB] text-[#450102]">
+    <!-- Navigation -->
+    <nav class="bg-[#450102] text-[#FDE4BB] py-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://i.ibb.co/fVLCz4TH/Whats-App-Image-2025-08-14-at-21-10-04-0cf8b40b.jpg" alt="cookie" class="w-15 h-10 mr-2">
+
+                <span class="heading-font text-2xl font-bold">Olive Bake's</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="hover:text-[#F9A700] transition">Home</a>
+                <a href="#menu" class="hover:text-[#F9A700] transition">Our Brownies</a>
+                <a href="#about" class="hover:text-[#F9A700] transition">Our Story</a>
+                <a href="#testimonials" class="hover:text-[#F9A700] transition">Reviews</a>
+                <a href="#contact" class="hover:text-[#F9A700] transition">Contact</a>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                
+                <button class="md:hidden text-xl" id="mobile-menu-button">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-[#450102] w-full absolute left-0 px-4 py-2" id="mobile-menu">
+            <a href="#home" class="block py-2 hover:text-[#F9A700] transition">Home</a>
+            <a href="#menu" class="block py-2 hover:text-[#F9A700] transition">Our Brownies</a>
+            <a href="#about" class="block py-2 hover:text-[#F9A700] transition">Our Story</a>
+            <a href="#testimonials" class="block py-2 hover:text-[#F9A700] transition">Reviews</a>
+            <a href="#contact" class="block py-2 hover:text-[#F9A700] transition">Contact</a>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-h-screen flex items-center justify-center text-center text-[#FDE4BB] px-4">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="heading-font text-4xl md:text-6xl font-bold mb-6">Home-Baked Brownies Crafted with Love</h1>
+            <p class="text-xl mb-8">made with love, rich chocolate, and a touch of happiness in every bite...</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+               <button onclick="window.location.href='https://www.instagram.com/olive_bakes_143?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=='" 
+    class="bg-[#F9A700] hover:bg-[#F9BE0F] text-[#450102] font-bold py-3 px-8 rounded-full text-lg transition transformhover:scale-105 pulse-animation">
+    Order Now
+</button>
+               <a href="tel:+919361323562">
+    <button class="border-2 border-[#F9A700] hover:bg-[#F9A700] hover:text-[#450102] text-[#FDE4BB] font-bold py-3 px-8 rounded-full text-lg transition">
+        Our Contact
+    </button>
+</a>
+
+            </div>
+        </div>
+    </section>
+    
+    <!-- Featured Section -->
+    <section class="py-16 bg-[#F9BE0F]">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center">
+                <div class="w-full md:w-1/2 mb-8 md:mb-0">
+                    <img src="https://media.istockphoto.com/id/1317446972/photo/vegan-chocolate-fudge-brownie.jpg?s=612x612&w=0&k=20&c=UhTs9IRcdP3jzIb3LoC4RF8A5ig-Pp5i4WOuCI9v9Ps=" 
+                         alt="Brownie close-up" class="rounded-lg shadow-xl w-full h-auto max-h-96 object-cover">
+                </div>
+                <div class="w-full md:w-1/2 md:pl-12">
+                    <h2 class="heading-font text-3xl md:text-4xl font-bold mb-6">Why Our Brownies Are Special</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex items-start">
+                            <div class="bg-[#450102] text-[#F9A700] p-3 rounded-full mr-4">
+                                <i class="fas fa-leaf text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-2">Premium Ingredients</h3>
+                                <p class="text-sm">Only the finest cocoa, creamy butter, and farm-fresh organic eggs go into every batch for an indulgent taste.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-[#450102] text-[#F9A700] p-3 rounded-full mr-4">
+                                <i class="fas fa-heart text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-2">Handcrafted</h3>
+                                <p class="text-sm">Every brownie is lovingly made by hand, ensuring perfection in texture, flavor, and presentation.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-[#450102] text-[#F9A700] p-3 rounded-full mr-4">
+                                <i class="fas fa-bolt text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-2">Fresh Daily</h3>
+                                <p class="text-sm">Baked each morning so you can enjoy brownies at their softest, warmest, and most flavorful.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-[#450102] text-[#F9A700] p-3 rounded-full mr-4">
+                                <i class="fas fa-star text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-2">Unique Recipes</h3>
+                                <p class="text-sm">Passed down through generations, our secret recipes deliver a one-of-a-kind brownie experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-[#FDE4BB]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4">Our Brownie Collection</h2>
+                <p class="max-w-2xl mx-auto">Explore our signature flavors that will satisfy every chocolate craving</p>
+            </div>
+            
+            <!-- Brownie Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="brownie-container">
+                <!-- Cards will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-[#450102] text-[#FDE4BB]">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="w-full md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <h2 class="heading-font text-3xl md:text-4xl font-bold mb-6">About Us</h2>
+                    <p class="mb-4">Food is something that makes us happy, something – that creates divine in souls and the reason for the bond between people. 
+             We celebrate festivals through various sweets from all over the country, from Kaju Katli originated in the royal kitchen of Mughals to Mysore Pak from the heart of Mysore. But have you tried something: brown in colour and extremely soft in texture, famous for its melting royalty…it’s nothing other than BROWNIES!! Though brownies originated in Chicago, the best versions of them are now at OLIVE BAKES, and we serve it all over Tamil Nadu , by our vast delivery facility. Let it be any type of browny, for any event. Here for you to serve our delight for any event in your house, with special offers just for you! 
+</p>
+                    <p class="mb-4">We ensure our quality remains same – every time and everywhere, by widening our service to the whole of Coimbatore and Tamil Nadu.  
+We know what you are worrying about – hygiene, right?
+</p>
+                    <p>Don’t worry, ours is home-made, specially designed and upgraded to a healthy, sweet, chocolaty and brown organic dish, to refresh your mood and health, so don’t miss out to try our brownies –  waiting for your order to spread joy and add festive mood to you and your family…at your doorstep.
+
+</p>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="relative">
+                        <img src="https://i.ibb.co/fVLCz4TH/Whats-App-Image-2025-08-14-at-21-10-04-0cf8b40b.jpg" 
+                             alt="Baker preparing brownies" class="rounded-lg shadow-xl w-full h-auto">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 bg-[#F9BE0F]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4">What Our Customers Say</h2>
+                <p class="max-w-2xl mx-auto">Don't just take our word for it - hear from our happy customers</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="testimonial-card p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-[#F9A700] text-2xl mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="mb-4 italic">"The best brownies I've ever had! The texture is perfect - fudgy but not too dense. I order a dozen every week!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-[#450102] mr-3 overflow-hidden">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Twitter_default_profile_400x400.png" alt="Sarah J." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <p class="font-bold">Mohammed</p>
+                            <p class="text-sm">Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-[#F9A700] text-2xl mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="mb-4 italic">"I ordered these for my office party and they were a massive hit! The Walnut Brownie is now legendary at our company."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-[#450102] mr-3 overflow-hidden">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDyoWzVV23CMWPISfSIBDm2_5eWltt0FlVhw&s" alt="Michael T." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <p class="font-bold">Thanvanthu</p>
+                            <p class="text-sm">Corporate Client</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-[#F9A700] text-2xl mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="mb-4 italic">"As a chocolate connoisseur, I'm very particular about my brownies. Olive Bake's exceeds all expectations every single time."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-[#450102] mr-3 overflow-hidden">
+                            <img src="https://cdn-icons-png.flaticon.com/512/12225/12225935.png" alt="Lisa M." class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <p class="font-bold">Sathreesh</p>
+                            <p class="text-sm">Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter -->
+    <section class="py-16 bg-[#450102] text-[#FDE4BB]">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4">Join Our Sweet Community</h2>
+            <p class="mb-8">Follow Us On Instagram To Recieve Frequent Updates!</p>
+            
+                <button type="button" 
+        onclick="window.location.href='https://www.instagram.com/olive_bakes_143?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=='"
+        class="bg-[#F9A700] hover:bg-[#F9BE0F] text-[#450102] font-bold py-3 px-6 rounded-full transition">
+    Go To Instagram
+</button>
+
+            </form>
+            
+            <p class="text-sm mt-4 text-[#F9A700]"></p>
+        </div>
+    </section>
+    
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-[#FDE4BB] text-[#450102] pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="heading-font text-xl font-bold mb-4">Olive Bake's</h3>
+                    <p class="mb-4">Home-Baked Brownies Crafted with Love.
+                  
+                  | Made By Novus Enterprises</p>
+                    <div class="flex space-x-4">
+                       
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="heading-font text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-[#F9A700] transition">Home</a></li>
+                        <li><a href="#menu" class="hover:text-[#F9A700] transition">Our Brownies</a></li>
+                        <li><a href="#about" class="hover:text-[#F9A700] transition">Our Story</a></li>
+                        <li><a href="#testimonials" class="hover:text-[#F9A700] transition">Reviews</a></li>
+                        <li><a href="#contact" class="hover:text-[#F9A700] transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="heading-font text-xl font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-[#F9A700] mt-1 mr-2"></i>
+                            <span>Alan Enzo | Alana Neorah, Madurai</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone text-[#F9A700] mt-1 mr-2"></i>
+                            <span>+91 9361323562</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i c
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-[#450102] pt-8 text-center">
+                <p>&copy; 2025 Olive Bake's. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Brownie data
+        const brownies = [
+            {
+                id: 1,
+                name: "Chocolate Brownie - 250 Grams",
+                description: "Our signature brownie with an ultra-rich, fudgy texture and deep chocolate flavor.",
+                price: "Rs.199",
+                category: "classic",
+                image: "https://www.inspiredtaste.net/wp-content/uploads/2025/03/Fudgy-Brownies-Recipe-1.jpg"
+            },
+            {
+                id: 2,
+                name: "Chocolate Brownie - 500 Grams",
+                description: "Decadent chocolate brownie swirled with ultra-rich fudgy flavour",
+                price: "Rs.399",
+                category: "premium",
+                image: "https://www.kingarthurbaking.com/sites/default/files/styles/featured_image/public/2025-06/Quick-and-Easy-Fudge-Brownies-5.jpg?itok=1vBK1hxs"
+            },
+            {
+                id: 3,
+                name: "Chocolate Brownie - 1KG",
+                description: "ur signature never-ending brownie with an ultra-rich, fudgy texture and deep chocolate flavor.",
+                price: "Rs.649",
+                category: "classic",
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ljInO-5QmTMlMZHBTWf9DQ28R9mUxVkHTw&s"
+            },
+            {
+                id: 4,
+                name: "Walnut Brownie - 250 Grams",
+                description: "rich, chocolatey base studded with crunchy walnuts",
+                price: "Rs.199",
+                category: "premium",
+                image: "https://cdn.grofers.com/assets/search/usecase/banner/walnut_brownie_01.png"
+            },
+            {
+                id: 5,
+                name: "Walnut Brownie - 500 Grams",
+                description: "rich, chocolatey base studded with crunchy walnuts",
+                price: "Rs.399",
+                category: "classic",
+                image: "https://madhousebakehouse.com.au/wp-content/uploads/2019/10/brownies-nutella.jpg"
+            },
+            {
+                id: 6,
+                name: "Walnut Brownie - 1KG",
+                description: "rich, chocolatey base studded with crunchy walnuts.",
+                price: "Rs.649",
+                category: "seasonal",
+                image: "https://tse2.mm.bing.net/th/id/OIP.MiNHyVpv_lOEQly39ErlZQHaLH?rs=1&pid=ImgDetMain&o=7&rm=3"
+            }
+        ];
+        
+        // Function to render brownies
+        function renderBrownies(category = 'all') {
+            const container = document.getElementById('brownie-container');
+            container.innerHTML = '';
+            
+            const filteredBrownies = category === 'all' 
+                ? brownies 
+                : brownies.filter(brownie => brownie.category === category);
+            
+            filteredBrownies.forEach(brownie => {
+                const card = document.createElement('div');
+                card.className = 'brownie-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300';
+                card.innerHTML = `
+                    <img src="${brownie.image}" alt="${brownie.name}" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="heading-font text-xl font-bold">${brownie.name}</h3>
+                            <span class="bg-[#F9A700] text-[#450102] px-3 py-1 rounded-full text-sm font-bold">${brownie.price}</span>
+                        </div>
+                        <p class="text-sm mb-4">${brownie.description}</p>
+                        
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+        
+        // Initialize with all brownies
+        renderBrownies();
+        
+        // Tab functionality
+        const tabs = document.querySelectorAll('.flavor-tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+                const category = tab.dataset.category;
+                renderBrownies(category);
+            });
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
